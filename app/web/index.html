@@ -4,6 +4,47 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>س‑ترجم — مترجم المستندات</title>
+
+    <!-- Primary SEO -->
+    <meta
+      name="description"
+      content="س‑ترجم مترجم مستندات مفتوح المصدر يمكن استضافته ذاتيًا. يترجم ملفات DOCX وPDF وPPTX وXLSX وTXT مع الحفاظ على التنسيق والتخطيط، ودعم كامل للكتابة من اليمين لليسار للعربية والعبرية والفارسية والأردية."
+    />
+    <meta name="application-name" content="س‑ترجم" />
+    <meta name="theme-color" content="#1a1b1e" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://s-trans.sb.sa/" />
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="س‑ترجم" />
+    <meta property="og:title" content="س‑ترجم — مترجم المستندات" />
+    <meta
+      property="og:description"
+      content="مترجم مستندات مفتوح المصدر يمكن استضافته ذاتيًا — يترجم DOCX وPDF وPPTX وXLSX وTXT مع الحفاظ على التنسيق ودعم كامل للكتابة من اليمين لليسار."
+    />
+    <meta property="og:url" content="https://s-trans.sb.sa/" />
+    <meta property="og:locale" content="ar_SA" />
+    <meta property="og:image" content="https://s-trans.sb.sa/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="س‑ترجم — مترجم المستندات" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="س‑ترجم — مترجم المستندات" />
+    <meta
+      name="twitter:description"
+      content="مترجم مستندات مفتوح المصدر يمكن استضافته ذاتيًا — يترجم DOCX وPDF وPPTX وXLSX وTXT مع الحفاظ على التنسيق ودعم كامل للكتابة من اليمين لليسار."
+    />
+    <meta name="twitter:image" content="https://s-trans.sb.sa/og-image.png" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,7 +53,41 @@
     />
   </head>
   <body class="bg-ink-0 text-paper-0 font-ar">
-    <div id="root"></div>
+    <div id="root">
+      <!--
+        Crawlable fallback rendered in the initial HTML before the React SPA
+        hydrates. createRoot() replaces these children on mount, so it never
+        shows to JS-enabled visitors; the sr-only styling keeps it invisible in
+        the brief window before hydration while remaining readable to crawlers.
+      -->
+      <header
+        style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;"
+      >
+        <h1>س‑ترجم — مترجم المستندات</h1>
+        <p>
+          مترجم مستندات مفتوح المصدر يمكن استضافته ذاتيًا. يترجم ملفات DOCX وPDF
+          وPPTX وXLSX وTXT مع الحفاظ على التنسيق والتخطيط الأصلي، مع دعم كامل
+          للكتابة من اليمين لليسار للعربية والعبرية والفارسية والأردية.
+        </p>
+      </header>
+    </div>
+    <noscript>
+      <div
+        style="max-width: 40rem; margin: 4rem auto; padding: 0 1.5rem; font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; line-height: 1.8;"
+      >
+        <h1>س‑ترجم — مترجم المستندات</h1>
+        <p>
+          س‑ترجم أداة مفتوحة المصدر يمكن استضافتها ذاتيًا لترجمة المستندات. يدعم
+          صيغ DOCX وPDF وPPTX وXLSX وTXT، ويحافظ على التنسيق والتخطيط الأصلي
+          للمستند، مع معالجة كاملة للكتابة من اليمين لليسار للغات العربية والعبرية
+          والفارسية والأردية.
+        </p>
+        <p>
+          هذا التطبيق يتطلب تفعيل JavaScript في المتصفح لاستخدام واجهة الترجمة.
+          يرجى تفعيل JavaScript ثم إعادة تحميل الصفحة.
+        </p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
