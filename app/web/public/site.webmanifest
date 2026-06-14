@@ -1,0 +1,32 @@
+{
+  "name": "س‑ترجم — مترجم المستندات",
+  "short_name": "س‑ترجم",
+  "description": "مترجم مستندات مفتوح المصدر يمكن استضافته ذاتيًا — DOCX وPDF وPPTX وXLSX وTXT مع الحفاظ على التنسيق ودعم الكتابة من اليمين لليسار.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1a1b1e",
+  "theme_color": "#1a1b1e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
